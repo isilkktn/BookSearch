@@ -66,7 +66,7 @@ st.markdown("""
 banner_path = Path(__file__).parent / "assets" / "banner.png"
 
 if banner_path.exists():
-    st.image(str(banner_path), use_container_width=True)
+    st.image(str(banner_path), width="stretch")
 else:
     st.title("📖 BookSearch")
 
@@ -148,7 +148,7 @@ min_rating = st.sidebar.slider(
 st.sidebar.button(
     "Filtreleri temizle",
     on_click=reset_filters,
-    use_container_width=True
+    width="stretch"
 )
 
 st.sidebar.divider()
@@ -337,7 +337,7 @@ if results:
         if st.button(
             "← Önceki",
             disabled=st.session_state.page == 1,
-            use_container_width=True
+            width="stretch"
         ):
             st.session_state.page -= 1
             st.rerun()
@@ -356,7 +356,7 @@ if results:
             disabled=(
                 st.session_state.page == total_pages
             ),
-            use_container_width=True
+            width="stretch"
         ):
             st.session_state.page += 1
             st.rerun()
