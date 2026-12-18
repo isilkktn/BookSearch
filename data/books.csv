@@ -4,3 +4,98 @@ id,title,author,publisher,category,price,rating,description,review
 3,1984,George Orwell,Can Yayınları,Distopya,150,4.7,Totaliter bir toplumun hikayesi,Sürükleyici bir kitap
 4,Küçük Prens,Antoine de Saint-Exupéry,Can Yayınları,Çocuk,90,4.8,Dostluk ve sevgi üzerine hikaye,Anlamlı ve etkileyici
 5,Simyacı,Paulo Coelho,Can Yayınları,Macera,140,4.6,Hayallerinin peşinden giden bir gezgin,İlham verici bir roman
+6,İçimizdeki Şeytan,Sabahattin Ali,Yapı Kredi,Roman,307,4.1,Bireyin kararları ve toplumsal baskı,İlgi çekici bir anlatım
+7,Kuyucaklı Yusuf,Sabahattin Ali,Yapı Kredi,Roman,344,4.8,Taşrada adalet ve aşk,Merak uyandıran bir kitap
+8,Tutunamayanlar,Oğuz Atay,İletişim,Roman,381,4.2,Modern yaşamda yabancılaşma,Etkileyici bir okuma deneyimi
+9,Tehlikeli Oyunlar,Oğuz Atay,İletişim,Roman,98,4.9,Kimlik ve gerçeklik arayışı,Konusu dikkat çekici
+10,Saatleri Ayarlama Enstitüsü,Ahmet Hamdi Tanpınar,Dergah,Roman,135,4.3,Modernleşme ve zaman üzerine hiciv,Akıcı ve düşündürücü
+11,Huzur,Ahmet Hamdi Tanpınar,Dergah,Roman,172,5.0,İstanbul ve aşk,İlgi çekici bir anlatım
+12,İnce Memed,Yaşar Kemal,Yapı Kredi,Roman,209,4.4,Çukurovada adalet arayışı,Merak uyandıran bir kitap
+13,Çalıkuşu,Reşat Nuri Güntekin,İnkılap,Roman,246,3.8,Bir öğretmenin Anadolu yolculuğu,Etkileyici bir okuma deneyimi
+14,Yaprak Dökümü,Reşat Nuri Güntekin,İnkılap,Roman,283,4.5,Aile ve toplumsal değişim,Konusu dikkat çekici
+15,Aşk-ı Memnu,Halit Ziya Uşaklıgil,Can Yayınları,Roman,320,3.9,Aile ilişkileri ve toplumsal beklentiler,Akıcı ve düşündürücü
+16,Mai ve Siyah,Halit Ziya Uşaklıgil,Can Yayınları,Roman,357,4.6,Sanat ve hayal kırıklığı,İlgi çekici bir anlatım
+17,Yaban,Yakup Kadri Karaosmanoğlu,İletişim,Roman,394,4.0,Anadolu ve aydın çatışması,Merak uyandıran bir kitap
+18,Sinekli Bakkal,Halide Edib Adıvar,Can Yayınları,Roman,111,4.7,İstanbulda kültürel değişim,Etkileyici bir okuma deneyimi
+19,Kiralık Konak,Yakup Kadri Karaosmanoğlu,İletişim,Roman,148,4.1,Kuşaklar arasında değer çatışması,Konusu dikkat çekici
+20,Fatih-Harbiye,Peyami Safa,Ötüken,Roman,185,4.8,Doğu ve Batı arasında kimlik,Akıcı ve düşündürücü
+21,Sefiller,Victor Hugo,İş Bankası,Dünya Klasikleri,222,4.2,Adalet ve merhamet,İlgi çekici bir anlatım
+22,Notre Dame'ın Kamburu,Victor Hugo,İş Bankası,Dünya Klasikleri,259,4.9,Orta Çağ Parisinde dışlanma,Merak uyandıran bir kitap
+23,Anna Karenina,Lev Tolstoy,İş Bankası,Dünya Klasikleri,296,4.3,Aile ve toplum ilişkileri,Etkileyici bir okuma deneyimi
+24,Savaş ve Barış,Lev Tolstoy,İş Bankası,Dünya Klasikleri,333,5.0,Savaş döneminde değişen hayatlar,Konusu dikkat çekici
+25,İvan İlyiç'in Ölümü,Lev Tolstoy,İş Bankası,Dünya Klasikleri,370,4.4,Yaşamın anlamı üzerine düşünceler,Akıcı ve düşündürücü
+26,Karamazov Kardeşler,Fyodor Dostoyevski,İş Bankası,Dünya Klasikleri,87,3.8,Aile ve ahlak çatışmaları,İlgi çekici bir anlatım
+27,Budala,Fyodor Dostoyevski,İş Bankası,Dünya Klasikleri,124,4.5,İyilik ve toplumsal beklentiler,Merak uyandıran bir kitap
+28,Yeraltından Notlar,Fyodor Dostoyevski,İş Bankası,Psikoloji,161,3.9,Yabancılaşma ve insan davranışı,Etkileyici bir okuma deneyimi
+29,Babalar ve Oğullar,İvan Turgenyev,İş Bankası,Dünya Klasikleri,198,4.6,Kuşaklar ve düşünce ayrılıkları,Konusu dikkat çekici
+30,Palto,Nikolay Gogol,İş Bankası,Dünya Klasikleri,235,4.0,Bürokrasi ve yalnızlık,Akıcı ve düşündürücü
+31,Dönüşüm,Franz Kafka,Can Yayınları,Dünya Klasikleri,272,4.7,Yabancılaşma ve aile,İlgi çekici bir anlatım
+32,Dava,Franz Kafka,Can Yayınları,Dünya Klasikleri,309,4.1,Bürokrasi ve adalet,Merak uyandıran bir kitap
+33,Şato,Franz Kafka,Can Yayınları,Dünya Klasikleri,346,4.8,Belirsizlik ve otorite,Etkileyici bir okuma deneyimi
+34,Gurur ve Önyargı,Jane Austen,İş Bankası,Romantik,383,4.2,Aşk ve toplumsal önyargılar,Konusu dikkat çekici
+35,Emma,Jane Austen,İş Bankası,Romantik,100,4.9,İlişkiler ve kendini tanıma,Akıcı ve düşündürücü
+36,Jane Eyre,Charlotte Brontë,Can Yayınları,Romantik,137,4.3,Bağımsızlık ve aşk,İlgi çekici bir anlatım
+37,Uğultulu Tepeler,Emily Brontë,Can Yayınları,Romantik,174,5.0,Tutku ve aile çatışması,Merak uyandıran bir kitap
+38,Küçük Kadınlar,Louisa May Alcott,İş Bankası,Dünya Klasikleri,211,4.4,Kardeşlik ve büyüme,Etkileyici bir okuma deneyimi
+39,Büyük Umutlar,Charles Dickens,İş Bankası,Dünya Klasikleri,248,3.8,Toplumsal sınıf ve gelişim,Konusu dikkat çekici
+40,İki Şehrin Hikayesi,Charles Dickens,İş Bankası,Tarih,285,4.5,Fransız Devrimi döneminde yaşam,Akıcı ve düşündürücü
+41,Oliver Twist,Charles Dickens,İş Bankası,Dünya Klasikleri,322,3.9,Yoksulluk ve dayanışma,İlgi çekici bir anlatım
+42,Monte Kristo Kontu,Alexandre Dumas,İş Bankası,Macera,359,4.6,Adalet ve uzun bir yolculuk,Merak uyandıran bir kitap
+43,Üç Silahşorlar,Alexandre Dumas,İş Bankası,Macera,396,4.0,Dostluk ve tarihsel macera,Etkileyici bir okuma deneyimi
+44,Don Kişot,Miguel de Cervantes,Yapı Kredi,Dünya Klasikleri,113,4.7,Hayal ve gerçeklik,Konusu dikkat çekici
+45,Robinson Crusoe,Daniel Defoe,İş Bankası,Macera,150,4.1,Issız adada yaşam,Akıcı ve düşündürücü
+46,Gulliver'in Gezileri,Jonathan Swift,İş Bankası,Macera,187,4.8,Hayali ülkeler ve toplumsal hiciv,İlgi çekici bir anlatım
+47,Moby Dick,Herman Melville,Yapı Kredi,Macera,224,4.2,Deniz yolculuğu ve takıntı,Merak uyandıran bir kitap
+48,Tom Sawyer'ın Maceraları,Mark Twain,İş Bankası,Macera,261,4.9,Çocukluk ve keşif,Etkileyici bir okuma deneyimi
+49,Huckleberry Finn'in Maceraları,Mark Twain,İş Bankası,Macera,298,4.3,Özgürlük ve dostluk,Konusu dikkat çekici
+50,Martin Eden,Jack London,İş Bankası,Roman,335,5.0,Yazarlık ve sınıf farklılıkları,Akıcı ve düşündürücü
+51,Beyaz Diş,Jack London,İş Bankası,Macera,372,4.4,Doğa ve hayatta kalma,İlgi çekici bir anlatım
+52,Vahşetin Çağrısı,Jack London,İş Bankası,Macera,89,3.8,Doğa ve uyum,Merak uyandıran bir kitap
+53,Yaşlı Adam ve Deniz,Ernest Hemingway,Bilgi,Roman,126,4.5,Sabır ve deniz,Etkileyici bir okuma deneyimi
+54,Fareler ve İnsanlar,John Steinbeck,Sel Yayıncılık,Roman,163,3.9,Dostluk ve geçim mücadelesi,Konusu dikkat çekici
+55,Gazap Üzümleri,John Steinbeck,Sel Yayıncılık,Roman,200,4.6,Göç ve ekonomik zorluklar,Akıcı ve düşündürücü
+56,Hayvan Çiftliği,George Orwell,Can Yayınları,Distopya,237,4.0,İktidar ve eşitlik üzerine alegori,İlgi çekici bir anlatım
+57,Cesur Yeni Dünya,Aldous Huxley,İthaki,Distopya,274,4.7,Teknoloji ve toplumsal kontrol,Merak uyandıran bir kitap
+58,Fahrenheit 451,Ray Bradbury,İthaki,Distopya,311,4.1,Kitaplar ve düşünce özgürlüğü,Etkileyici bir okuma deneyimi
+59,Biz,Yevgeni Zamyatin,İthaki,Distopya,348,4.8,Bireysellik ve otorite,Konusu dikkat çekici
+60,Dune,Frank Herbert,İthaki,Bilim Kurgu,385,4.2,Çöl gezegeninde siyaset ve ekoloji,Akıcı ve düşündürücü
+61,Vakıf,Isaac Asimov,İthaki,Bilim Kurgu,102,4.9,Galaktik uygarlık ve bilim,İlgi çekici bir anlatım
+62,Ben Robot,Isaac Asimov,İthaki,Bilim Kurgu,139,4.3,Robotlar ve etik,Merak uyandıran bir kitap
+63,Zaman Makinesi,H. G. Wells,İthaki,Bilim Kurgu,176,5.0,Geleceğe yolculuk,Etkileyici bir okuma deneyimi
+64,Dünyalar Savaşı,H. G. Wells,İthaki,Bilim Kurgu,213,4.4,Dünya dışı yaşamla karşılaşma,Konusu dikkat çekici
+65,Görünmez Adam,H. G. Wells,İthaki,Bilim Kurgu,250,3.8,Bilim ve sorumluluk,Akıcı ve düşündürücü
+66,Denizler Altında Yirmi Bin Fersah,Jules Verne,İş Bankası,Bilim Kurgu,287,4.5,Denizaltı keşifleri,İlgi çekici bir anlatım
+67,Dünyanın Merkezine Yolculuk,Jules Verne,İş Bankası,Bilim Kurgu,324,3.9,Yer altında keşif,Merak uyandıran bir kitap
+68,Seksen Günde Devriâlem,Jules Verne,İş Bankası,Macera,361,4.6,Dünya çevresinde yolculuk,Etkileyici bir okuma deneyimi
+69,Hobbit,J. R. R. Tolkien,Metis,Fantastik,398,4.0,Büyülü dünyada macera,Konusu dikkat çekici
+70,Yüzük Kardeşliği,J. R. R. Tolkien,Metis,Fantastik,115,4.7,Dostluk ve fantastik yolculuk,Akıcı ve düşündürücü
+71,İki Kule,J. R. R. Tolkien,Metis,Fantastik,152,4.1,Orta Dünyada dayanışma,İlgi çekici bir anlatım
+72,Kralın Dönüşü,J. R. R. Tolkien,Metis,Fantastik,189,4.8,Umut ve sorumluluk,Merak uyandıran bir kitap
+73,Yerdeniz Büyücüsü,Ursula K. Le Guin,Metis,Fantastik,226,4.2,Büyü ve kendini tanıma,Etkileyici bir okuma deneyimi
+74,Mülksüzler,Ursula K. Le Guin,Metis,Bilim Kurgu,263,4.9,Farklı toplum düzenleri,Konusu dikkat çekici
+75,Karanlığın Sol Eli,Ursula K. Le Guin,İthaki,Bilim Kurgu,300,4.3,Kültürler arası anlayış,Akıcı ve düşündürücü
+76,Alice Harikalar Diyarında,Lewis Carroll,İş Bankası,Fantastik,337,5.0,Hayal gücü ve merak,İlgi çekici bir anlatım
+77,Oz Büyücüsü,L. Frank Baum,İş Bankası,Fantastik,374,4.4,Dostluk ve büyülü yolculuk,Merak uyandıran bir kitap
+78,Doğu Ekspresinde Cinayet,Agatha Christie,Altın Kitaplar,Polisiye,91,3.8,Trende geçen gizem,Etkileyici bir okuma deneyimi
+79,Nil'de Ölüm,Agatha Christie,Altın Kitaplar,Polisiye,128,4.5,Mısırda dedektiflik hikayesi,Konusu dikkat çekici
+80,Roger Ackroyd Cinayeti,Agatha Christie,Altın Kitaplar,Polisiye,165,3.9,Bir kasabada gizemli olay,Akıcı ve düşündürücü
+81,Baskerville'lerin Köpeği,Arthur Conan Doyle,İş Bankası,Polisiye,202,4.6,Sherlock Holmes ve gizem,İlgi çekici bir anlatım
+82,Kızıl Dosya,Arthur Conan Doyle,İş Bankası,Polisiye,239,4.0,Dedektiflik ve mantık,Merak uyandıran bir kitap
+83,Dörtlerin İmzası,Arthur Conan Doyle,İş Bankası,Polisiye,276,4.7,Gizemli bir araştırma,Etkileyici bir okuma deneyimi
+84,Gülün Adı,Umberto Eco,Can Yayınları,Polisiye,313,4.1,Orta Çağ manastırında gizem,Konusu dikkat çekici
+85,Benim Adım Kırmızı,Orhan Pamuk,Yapı Kredi,Tarih,350,4.8,Osmanlı sanat dünyası ve gizem,Akıcı ve düşündürücü
+86,Beyaz Kale,Orhan Pamuk,Yapı Kredi,Tarih,387,4.2,Osmanlı döneminde kimlik,İlgi çekici bir anlatım
+87,Semerkant,Amin Maalouf,Yapı Kredi,Tarih,104,4.9,Ömer Hayyam ve tarihsel yolculuk,Merak uyandıran bir kitap
+88,Afrikalı Leo,Amin Maalouf,Yapı Kredi,Tarih,141,4.3,Akdeniz dünyasında kültürler,Etkileyici bir okuma deneyimi
+89,Sapiens,Yuval Noah Harari,Kolektif,Tarih,178,5.0,İnsanlık tarihine genel bakış,Konusu dikkat çekici
+90,İnsanın Anlam Arayışı,Viktor Frankl,Okuyan Us,Psikoloji,215,4.4,Anlam ve dayanıklılık,Akıcı ve düşündürücü
+91,Akış,Mihaly Csikszentmihalyi,Buzdağı,Psikoloji,252,3.8,Dikkat ve deneyim,İlgi çekici bir anlatım
+92,Hızlı ve Yavaş Düşünme,Daniel Kahneman,Varlık,Psikoloji,289,4.5,Karar verme ve biliş,Merak uyandıran bir kitap
+93,Atomik Alışkanlıklar,James Clear,Pegasus,Kişisel Gelişim,326,3.9,Alışkanlık ve küçük değişimler,Etkileyici bir okuma deneyimi
+94,Etkili İnsanların 7 Alışkanlığı,Stephen R. Covey,Varlık,Kişisel Gelişim,363,4.6,Planlama ve kişisel sorumluluk,Konusu dikkat çekici
+95,Derin Çalışma,Cal Newport,Metropolis,Kişisel Gelişim,400,4.0,Odaklanma ve çalışma düzeni,Akıcı ve düşündürücü
+96,Devlet,Platon,İş Bankası,Felsefe,117,4.7,Adalet ve ideal toplum,İlgi çekici bir anlatım
+97,Sokrates'in Savunması,Platon,İş Bankası,Felsefe,154,4.1,Sorgulama ve erdem,Merak uyandıran bir kitap
+98,Kendime Düşünceler,Marcus Aurelius,İş Bankası,Felsefe,191,4.8,Stoacılık ve günlük yaşam,Etkileyici bir okuma deneyimi
+99,Denemeler,Michel de Montaigne,İş Bankası,Felsefe,228,4.2,İnsan doğası ve düşünce,Konusu dikkat çekici
+100,Sofie'nin Dünyası,Jostein Gaarder,Pan,Felsefe,265,4.9,Felsefe tarihine giriş,Akıcı ve düşündürücü
