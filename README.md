@@ -1,4 +1,3 @@
-
 # 📚 BookSearch – Akıllı Kitap Arama Motoru
 
 BookSearch, Zone Indexing, Weighted Zone Scoring ve
@@ -7,6 +6,16 @@ arama motorudur.
 
 Proje, Akıllı Bilgi Erişim Sistemleri ve Metin Analitiği
 dersi kapsamında bireysel olarak geliştirilmiştir.
+
+## 🌐 Canlı Uygulama
+
+BookSearch uygulaması Streamlit Community Cloud
+üzerinde yayınlanmıştır.
+
+[📚 BookSearch Canlı Uygulamasını Aç](https://booksearch-isilkktn.streamlit.app/)
+
+Uygulamaya herhangi bir kurulum yapmadan
+tarayıcı üzerinden erişebilirsiniz.
 
 ## Projenin Özellikleri
 
@@ -20,6 +29,7 @@ dersi kapsamında bireysel olarak geliştirilmiştir.
 - Streamlit tabanlı kullanıcı arayüzü
 - Sayfalama ve temsili kitap kapakları
 - Dört farklı ağırlık modeliyle deneysel analiz
+- İnternet üzerinden erişilebilir canlı uygulama
 
 ## Kullanılan Teknolojiler
 
@@ -29,6 +39,7 @@ dersi kapsamında bireysel olarak geliştirilmiştir.
 - NumPy
 - Matplotlib
 - Git ve GitHub
+- Streamlit Community Cloud
 
 ## Arama Algoritması
 
@@ -203,13 +214,21 @@ Güncel model karşılaştırma tablosu:
 
 [Detaylı deney sonuçları](results/detailed_results.csv)
 
+### Precision@5 Karşılaştırması
+
+![Precision@5](results/precision_at_5.png)
+
+### Precision@10 Karşılaştırması
+
+![Precision@10](results/precision_at_10.png)
+
+### Recall Karşılaştırması
+
+![Recall](results/recall.png)
+
 ### MRR Karşılaştırması
 
 ![MRR](results/mrr.png)
-
-### Precision@5 Karşılaştırması
-
-![Precision](results/precision_at_5.png)
 
 ### Tahmini CTR Karşılaştırması
 
@@ -219,6 +238,11 @@ Güncel model karşılaştırma tablosu:
 
 ![Search Time](results/search_time_ms.png)
 
+Deneysel değerlendirme sonucunda Model A ve Model D,
+MRR ve tahmini CTR metriklerinde aynı performansı
+göstermiştir. Projede varsayılan ağırlık modeli olarak
+Model A kullanılmaktadır.
+
 ## Test
 
 Temel arama testi aşağıdaki komutla çalıştırılabilir:
@@ -226,6 +250,13 @@ Temel arama testi aşağıdaki komutla çalıştırılabilir:
 ```bash
 python test_search.py
 ```
+
+Proje, GitHub üzerinden farklı bir klasöre klonlanarak
+kurulum ve çalıştırma açısından test edilmiştir.
+
+Ayrıca Streamlit Community Cloud üzerinde yayınlanan
+canlı uygulamanın erişim ve arama işlemleri başarıyla
+test edilmiştir.
 
 ## Sınırlılıklar
 
@@ -240,19 +271,22 @@ python test_search.py
 
 ## Gelecekte Yapılabilecek Geliştirmeler
 
-- Daha büyük veri setleri
+- Daha büyük ve gerçek kitap veri setleri
 - Anlamsal arama
 - Türkçe kök bulma
 - Otomatik sorgu tamamlama
 - Yazım hatası düzeltme
+- BM25 algoritmasıyla performans karşılaştırması
+- Kitap öneri sistemleri
 - Gerçek kullanıcı verileriyle CTR analizi
 
 ## Geliştirici
 
 - Ad Soyad: Ferda Işıl Kökten
-- Öğrenci No: 2609111042
 - Proje Türü: Bireysel Ders Projesi
+- Ders: Akıllı Bilgi Erişim Sistemleri ve Metin Analitiği
 
-## GitHub
+## Proje Bağlantıları
 
-https://github.com/isilkktn/BookSearch
+- [GitHub Proje Deposu](https://github.com/isilkktn/BookSearch)
+- [Canlı BookSearch Uygulaması](https://booksearch-isilkktn.streamlit.app/)
