@@ -1,0 +1,103 @@
+
+[
+    {
+        "query": "Kürk Mantolu Madonna",
+        "type": "title",
+        "relevant_ids": [1]
+    },
+    {
+        "query": "İnce Memed",
+        "type": "title",
+        "relevant_ids": [12]
+    },
+    {
+        "query": "Küçük Prens",
+        "type": "title",
+        "relevant_ids": [4]
+    },
+    {
+        "query": "Zaman Makinesi",
+        "type": "title",
+        "relevant_ids": [63]
+    },
+    {
+        "query": "Savaş ve Barış",
+        "type": "title",
+        "relevant_ids": [24]
+    },
+    {
+        "query": "Can Yayınları",
+        "type": "publisher",
+        "relevant_ids": [3, 4, 5, 15, 16, 18, 31, 32, 33, 36, 37, 56, 84]
+    },
+    {
+        "query": "Yapı Kredi",
+        "type": "publisher",
+        "relevant_ids": [1, 6, 7, 12, 44, 47, 85, 86, 87, 88]
+    },
+    {
+        "query": "İthaki",
+        "type": "publisher",
+        "relevant_ids": [57, 58, 59, 60, 61, 62, 63, 64, 65, 75]
+    },
+    {
+        "query": "Metis",
+        "type": "publisher",
+        "relevant_ids": [69, 70, 71, 72, 73, 74]
+    },
+    {
+        "query": "yalnızlık",
+        "type": "description",
+        "relevant_ids": [1, 30]
+    },
+    {
+        "query": "adalet",
+        "type": "description",
+        "relevant_ids": [7, 12, 21, 32, 42, 96]
+    },
+    {
+        "query": "dostluk",
+        "type": "description",
+        "relevant_ids": [4, 43, 49, 54, 70, 77]
+    },
+    {
+        "query": "yabancılaşma",
+        "type": "description",
+        "relevant_ids": [8, 28, 31]
+    },
+    {
+        "query": "gizem",
+        "type": "description",
+        "relevant_ids": [78, 80, 81, 83, 84, 85]
+    },
+    {
+        "query": "düşündürücü",
+        "type": "review",
+        "relevant_ids": [2, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]
+    },
+    {
+        "query": "etkileyici",
+        "type": "review",
+        "relevant_ids": [1, 4, 8, 13, 18, 23, 28, 33, 38, 43, 48, 53, 58, 63, 68, 73, 78, 83, 88, 93, 98]
+    },
+    {
+        "query": "Kafka",
+        "type": "unsupported_author",
+        "relevant_ids": [31, 32, 33]
+    },
+    {
+        "query": "Can Yayınları aşk",
+        "type": "mixed",
+        "relevant_ids": [36]
+    },
+    {
+        "query": "Yapı Kredi adalet",
+        "type": "mixed",
+        "relevant_ids": [7, 12]
+    },
+    {
+        "query": "Metis dostluk",
+        "type": "mixed",
+        "relevant_ids": [70]
+    }
+]
