@@ -100,4 +100,25 @@
         "type": "mixed",
         "relevant_ids": [70]
     }
+    ,
+{
+    "query": "Küçük dostluk",
+    "type": "mixed",
+    "relevant_ids": [4]
+},
+{
+    "query": "İthaki bilim",
+    "type": "mixed",
+    "relevant_ids": [61, 65]
+},
+{
+    "query": "Yapı Kredi deniz",
+    "type": "mixed",
+    "relevant_ids": [47, 88]
+},
+{
+    "query": "Can Yayınları gizem",
+    "type": "mixed",
+    "relevant_ids": [84]
+}
 ]
